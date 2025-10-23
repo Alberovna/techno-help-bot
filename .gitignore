@@ -1,0 +1,7 @@
+cat > .gitignore << EOF
+.env
+google_creds.json
+__pycache__/
+*.pyc
+*.csv
+EOF
